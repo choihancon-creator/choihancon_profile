@@ -1,0 +1,6 @@
+{
+  "name": "한국AI콘텐츠연구소",
+  "description": "한국AI콘텐츠연구소 최형욱 소장 공식 웹사이트 - About, Courses, Channel, Contact",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
